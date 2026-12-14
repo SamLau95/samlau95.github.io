@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 /*
  * sadly, i can't use oxfmt with astro files yet until
@@ -9,4 +10,85 @@
 @theme {
   --color-offblack: oklch(22% 0 0);
   --color-offwhite: oklch(99% 0 0);
+}
+
+.prose {
+  --rhythm: calc(1.125rem * 1.5);
+  font-size: 1.125rem;
+  line-height: var(--rhythm);
+  --tw-prose-body: var(--color-offblack);
+  --tw-prose-headings: var(--color-offblack);
+  --tw-prose-lead: var(--color-offblack);
+  --tw-prose-links: var(--color-offblack);
+  --tw-prose-bold: var(--color-offblack);
+  --tw-prose-counters: oklch(22% 0 0 / 0.6);
+  --tw-prose-bullets: oklch(22% 0 0 / 0.4);
+  --tw-prose-hr: oklch(22% 0 0 / 0.2);
+  --tw-prose-quotes: var(--color-offblack);
+  --tw-prose-quote-borders: oklch(22% 0 0 / 0.2);
+  --tw-prose-captions: oklch(22% 0 0 / 0.7);
+  --tw-prose-code: var(--color-offblack);
+  --tw-prose-th-borders: oklch(22% 0 0 / 0.25);
+  --tw-prose-td-borders: oklch(22% 0 0 / 0.1);
+}
+
+.prose h1 {
+  font-size: 2.5rem;
+  line-height: calc(var(--rhythm) * 2);
+  margin-block: 0 var(--rhythm);
+}
+
+@media (width >= 40rem) {
+  .prose h1 {
+    font-size: 3.75rem;
+    line-height: calc(var(--rhythm) * 3);
+  }
+}
+
+.prose h2 {
+  font-size: 1.5rem;
+  line-height: var(--rhythm);
+  margin-block: calc(var(--rhythm) * 2.5) calc(var(--rhythm) * 0.5);
+}
+
+.prose h3 {
+  font-size: 1.25rem;
+  line-height: var(--rhythm);
+  margin-block: calc(var(--rhythm) * 1.5) calc(var(--rhythm) * 0.5);
+}
+
+.prose h4 {
+  font-size: 1.125rem;
+  line-height: var(--rhythm);
+  margin-block: calc(var(--rhythm) * 1.5) calc(var(--rhythm) * 0.5);
+}
+
+.prose :is(p, ul, ol, blockquote, pre, table, figure, hr) {
+  margin-block: var(--rhythm) 0;
+}
+
+.prose :is(h1, h2, h3, h4) + * {
+  margin-top: 0;
+}
+
+.prose > :first-child {
+  margin-top: 0;
+}
+
+.prose li,
+.prose li :is(p, ul, ol),
+.prose img {
+  margin-block: 0;
+}
+
+.prose pre {
+  line-height: 1.5;
+}
+
+.prose:has(.rhythm-toggle input:checked) {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 calc(var(--rhythm) - 1px),
+    oklch(60% 0.2 25 / 0.3) calc(var(--rhythm) - 1px) var(--rhythm)
+  );
 }
