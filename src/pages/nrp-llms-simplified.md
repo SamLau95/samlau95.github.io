@@ -247,12 +247,11 @@ The NRP's lineup changes over time, so check the
 [current model list](https://nrp.ai/documentation/userdocs/ai/llm-managed/models/)
 before you commit to one for a course. As of this writing:
 
-| Model               | Good for                                        | Parallel requests per person |
-| ------------------- | ----------------------------------------------- | ---------------------------- |
-| `deepseek-v4-flash` | Coding agents. My default.                      | 16                           |
-| `glm-5`             | The strongest coding model, but heavily limited | 2                            |
-| `qwen3`             | General use, images and video as input          | 16                           |
-| `gpt-oss`           | Reproducibility; a long-term-support candidate  | 16                           |
+| Model               | Good for                                    | Parallel requests per person |
+| ------------------- | ------------------------------------------- | ---------------------------- |
+| `deepseek-v4-flash` | Coding agents. My default.                  | 16                           |
+| `glm-5`             | The strongest coding model, but can be slow | 2                            |
+| `qwen3`             | General use, images and video as input      | 16                           |
 
 I default to `deepseek-v4-flash` because it's strong at coding and allows plenty of parallel
 requests, which matters for agents that run subagents. `glm-5` scores higher on coding benchmarks,
