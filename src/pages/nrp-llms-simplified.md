@@ -257,10 +257,6 @@ I default to `deepseek-v4-flash` because it's strong at coding and allows plenty
 requests, which matters for agents that run subagents. `glm-5` scores higher on coding benchmarks,
 but only allows 2 requests at a time.
 
-Some models, including `deepseek-v4-flash` and `glm-5`, are marked as "evaluating" by the NRP, which
-means they could be swapped out. If you need a model to stay the same for a whole term, ask in the
-support chat.
-
 ## Using the NRP with your students
 
 Once your own setup works, you can get your students set up too. The NRP has **training join
