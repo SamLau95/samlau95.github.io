@@ -33,15 +33,14 @@
 }
 
 .prose h1 {
-  font-size: 2.5rem;
+  font-size: 2rem;
   line-height: calc(var(--rhythm) * 2);
   margin-block: 0 var(--rhythm);
 }
 
 @media (width >= 40rem) {
   .prose h1 {
-    font-size: 3.75rem;
-    line-height: calc(var(--rhythm) * 3);
+    font-size: 2.75rem;
   }
 }
 
