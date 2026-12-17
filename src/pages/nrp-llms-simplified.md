@@ -93,10 +93,14 @@ channel to turn it on.
 
 ### Step 2: Create an API key
 
-1. Go to the [LLM API Keys page](https://nrp.ai/llmtoken/) (also under **My account** in the site
+1. Fill in your namespace details. Go to the [Namespaces page](https://nrp.ai/namespaces/),
+   click your namespace, then click **Details**. Enter a Description, Institution, and
+   Publications (you can write "None" for Publications). The NRP requires this before you can
+   create LLM API keys.
+2. Go to the [LLM API Keys page](https://nrp.ai/llmtoken/) (also under **My account** in the site
    menu).
-2. Create a key and copy it. The Alias field is just a name for the key to help you remember what the key is used for. In the Group field, you should select your newly created namespace.
-3. Save it as an environment variable. Add this line to your `~/.zshrc` or `~/.bashrc`:
+3. Create a key and copy it. The Alias field is just a name for the key to help you remember what the key is used for. In the Group field, you should select your newly created namespace.
+4. Save it as an environment variable. Add this line to your `~/.zshrc` or `~/.bashrc`:
 
    ```sh
    export NRP_API_KEY="paste-your-key-here"
